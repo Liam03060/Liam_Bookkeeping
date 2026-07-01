@@ -1,0 +1,120 @@
+/* 🌿 Liam记账 - 森林小熊治愈风格 */
+
+:root {
+  --bg-cream: #F5F0E8;
+  --card-warm: #FFFAF2;
+  --green-sage: #6B9E6D;
+  --green-light: #A8D5A2;
+  --orange-honey: #E8A850;
+  --brown-warm: #4A3728;
+  --tan-soft: #E8D5B7;
+  --sidebar-width: 200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-cream);
+}
+
+/* 🖱️ 禁止文本选择（桌面体验） */
+.app-shell {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 💰 金额等宽数字 */
+.amount-text {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* 📜 治愈系滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4C4A8;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C0AD8E;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* 🌟 治愈系按钮动效 */
+@keyframes gentle-bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.btn-healing {
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn-healing:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(107, 158, 109, 0.25);
+}
+
+.btn-healing:active {
+  transform: scale(0.97);
+}
+
+/* 🎴 卡片软萌阴影 */
+.card-healing {
+  box-shadow:
+    0 2px 16px rgba(139, 115, 85, 0.06),
+    0 0 0 1px rgba(232, 213, 183, 0.3);
+  transition: all 0.3s ease;
+}
+
+.card-healing:hover {
+  box-shadow:
+    0 6px 24px rgba(139, 115, 85, 0.10),
+    0 0 0 1px rgba(107, 158, 109, 0.15);
+}
+
+/* 📝 输入框聚焦光晕 */
+.ant-input:focus,
+.ant-input-number-focused,
+.ant-picker-focused,
+.ant-select-focused .ant-select-selector {
+  box-shadow: 0 0 0 3px rgba(107, 158, 109, 0.12) !important;
+  border-color: #6B9E6D !important;
+}
+
+/* 🎨 选中/悬浮的背景色 */
+.ant-menu-item-selected {
+  background: linear-gradient(135deg, #E8F5E8 0%, #F0F8E8 100%) !important;
+}
+
+.ant-table-row:hover > td {
+  background: #FFF8EE !important;
+}
+
+/* 🏷️ Tag 标签颜色覆盖 */
+.ant-tag-blue {
+  background: #E8F5E8;
+  border-color: #A8D5A2;
+  color: #5B8C5A;
+}
