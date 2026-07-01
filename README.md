@@ -98,3 +98,6 @@ liam-ledger/
 ## 📄 许可
 
 MIT License
+
+如果喜欢可以给我一个star,谢谢~
+If you like this app，pls give me a star~
